@@ -8,6 +8,12 @@ iOS 7.0 以上
 それ以外のバージョンに関しては動作保証対象外となります。
 </pre>
 
+##### 前提
+XCODEプロジェクトに以下のFrameworkを追加する必要があります。
+<pre>
+ AdSupport.framework
+</pre>
+
 ##### 事前準備
 <pre>
 PolymorphicAds 広告主様向け管理画面へのアカウント登録が必要となります。
