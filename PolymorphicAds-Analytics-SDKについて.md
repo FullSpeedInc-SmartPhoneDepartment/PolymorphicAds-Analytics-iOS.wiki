@@ -30,7 +30,7 @@ PolymorphicAds 広告主様向け管理画面へのアカウント登録が必�
 
 **実装手順**
 
-* [効果測定のリクエスト]
+* [リクエスト](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-iOS/wiki/%E5%8A%B9%E6%9E%9C%E6%B8%AC%E5%AE%9A%E3%81%AE%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88)
 
 ***
 
