@@ -23,7 +23,7 @@ PolymorphicAds 広告主様向け管理画面へのアカウント登録が必�
 
 ##### PolymorphicAds Analytics SDKの組み込み
 
-* [手動でSDKを追加する(作成中）](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-iOS/wiki/%E6%89%8B%E5%8B%95%E3%81%A7SDK%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
+* [手動でSDKを追加する](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-iOS/wiki/%E6%89%8B%E5%8B%95%E3%81%A7SDK%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
 * [CocoaPodsからSDKを追加する](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-iOS/wiki/CocoaPods%E3%81%8B%E3%82%89SDK%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
 
 ***
